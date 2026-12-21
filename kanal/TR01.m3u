@@ -52,7 +52,7 @@ https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
 #EXTINF:30,4TÜRKPOP
 https://cdn-4turkpop.yayin.com.tr/4turkpop/4turkpop/chunklist.m3u8
 #EXTINF:0,TMB
-https://str.yodacdn.net/tmb_tr_app/tracks-v1a1/mono.ts.m3u8?token=tmb_app_token_13579
+https://cehri50-yayinim.mkkalozgul.workers.dev/?url=https://vavoo.to/vavoo-iptv/play/3465087001358304a0f232
 #EXTINF:250,Damar TV
 https://livetv.work/play/tr/damartv.php
 #EXTINF:149,Ezo TV

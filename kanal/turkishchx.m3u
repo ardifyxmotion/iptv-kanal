@@ -1,0 +1,73 @@
+#EXTM3U
+#EXTINF:60 tvg-logo="https://raw.githubusercontent.com/ardifyxmotion/iptv-kanal/main/tv-logo/TRT1.png" tvg-name="TRT 1",TRT 1
+https://trt.daioncdn.net/trt-1/master.m3u8?app=web
+#EXTINF:1780 tvg-logo="https://raw.githubusercontent.com/ardifyxmotion/iptv-kanal/main/tv-logo/SHOW_MAX.png" tvg-name="ShowMax",ShowMax
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showmax/showmax.m3u8
+#EXTINF:2700 tvg-logo="https://raw.githubusercontent.com/ardifyxmotion/iptv-kanal/main/tv-logo/SHOW_TURK.png" tvg-name="Show Türk",Show Türk
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8#all
+#EXTINF:300 tvg-logo="https://raw.githubusercontent.com/ardifyxmotion/iptv-kanal/main/tv-logo/SHOW_TV.png" tvg-name="Show TV",Show TV
+https://ciner.daioncdn.net/showtv/showtv.m3u8?ce=3&app=4bc856ef-4c68-4a94-bc87-37dfaaa66558
+#EXTINF:300 tvg-logo="https://raw.githubusercontent.com/ardifyxmotion/iptv-kanal/main/tv-logo/KANAL_D.png" tvg-name="Kanal D",Kanal D
+https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
+#EXTINF:60 tvg-logo="https://raw.githubusercontent.com/ardifyxmotion/iptv-kanal/main/tv-logo/EURO_D.png" tvg-name="EURO D HD",EURO D HD
+http://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
+#EXTINF:2640 tvg-logo="https://raw.githubusercontent.com/ardifyxmotion/iptv-kanal/main/tv-logo/ATV_TR.png" tvg-name="ATV",ATV
+http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8
+#EXTINF:29 tvg-logo="https://raw.githubusercontent.com/ardifyxmotion/iptv-kanal/main/tv-logo/ATV_AVRUPA.png" tvg-name="ATV AVRUPA",ATV AVRUPA
+https://cehri50-yayinim.mkkalozgul.workers.dev/?url=https://vavoo.to/vavoo-iptv/play/9008513956c6b4eb4e05
+#EXTINF:300 tvg-logo="https://raw.githubusercontent.com/ardifyxmotion/iptv-kanal/main/tv-logo/A_HABER.png" tvg-name="A HABER",A HABER
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p.m3u8
+#EXTINF:60 tvg-logo="https://raw.githubusercontent.com/ardifyxmotion/iptv-kanal/main/tv-logo/STAR_TV.png" tvg-name="Star TV",Star TV
+https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/ardifyxmotion/iptv-kanal/main/tv-logo/EUROSTAR.png" tvg-name="Euro Star",Euro Star
+http://31.43.191.125:8080/VIP01361740328055349/dd5808c9dede/140971
+#EXTINF:2590 tvg-logo="https://raw.githubusercontent.com/ardifyxmotion/iptv-kanal/main/tv-logo/KANAL_7.png" tvg-name="Kanal 7",Kanal 7
+https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8
+#EXTINF:32 tvg-logo="https://raw.githubusercontent.com/ardifyxmotion/iptv-kanal/main/tv-logo/KANAL_7AVRUPA.png" tvg-name="Kanal 7 Avrupa",Kanal 7 Avrupa
+https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
+#EXTINF:1800 tvg-logo="https://raw.githubusercontent.com/ardifyxmotion/iptv-kanal/main/tv-logo/imgi_22_500px-NOW_TV_(Turkey)_wordmark-red.svg.png" tvg-name="NOW",NOW
+https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
+#EXTINF:120 tvg-logo="https://raw.githubusercontent.com/ardifyxmotion/iptv-kanal/main/tv-logo/TV8_TR.png" tvg-name="TV8",TV8
+https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788
+#EXTINF:286 tvg-logo="https://raw.githubusercontent.com/ardifyxmotion/iptv-kanal/main/tv-logo/TV8.5_TR.png" tvg-name="TV8.5",TV8.5
+https://tv8.daioncdn.net/tv8bucuk/tv8bucuk_1080p.m3u8?app=tv8bucuk_web&ce=3?token=m98huMSvPul5ZcUf5IjhUA&tms=1767241867
+#EXTINF:70 tvg-logo="https://raw.githubusercontent.com/ardifyxmotion/iptv-kanal/main/tv-logo/A2_TR.png" tvg-name="A2",A2
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv_1080p.m3u8
+#EXTINF:60 tvg-logo="https://raw.githubusercontent.com/ardifyxmotion/iptv-kanal/main/tv-logo/teve2_TR.png" tvg-name="teve2",teve2
+https://demiroren.daioncdn.net/teve2/teve2_1080p.m3u8?&sid=8c6cymtzt94w&app=6aab838a-437e-4a1b-bbd0-e30f79cdbbbd&ce=3
+#EXTINF:1150 tvg-logo="https://raw.githubusercontent.com/ardifyxmotion/iptv-kanal/main/tv-logo/A2_TR.png" tvg-name="A2",A2
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
+#EXTINF:24 tvg-logo="https://raw.githubusercontent.com/ardifyxmotion/iptv-kanal/main/tv-logo/POWERTURK_TV.png" tvg-name="Power Türk TV",Power Türk TV
+https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8
+#EXTINF:31 tvg-logo="https://raw.githubusercontent.com/ardifyxmotion/iptv-kanal/main/tv-logo/POWERTURK_TAPTAZE.png" tvg-name="Power Türk Taptaze",Power Türk Taptaze
+https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
+#EXTINF:33 tvg-logo="https://raw.githubusercontent.com/ardifyxmotion/iptv-kanal/main/tv-logo/POWERTURK_SLOW.png" tvg-name="Power Türk Slow",Power Türk Slow
+https://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
+#EXTINF:25 tvg-logo="https://cdn.powergroup.com.tr/image/500x500/powerapp/channels/v3/logo_2542.png" tvg-name="Power Türk Akustik",Power Türk Akustik
+https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
+#EXTINF:30 tvg-logo="https://raw.githubusercontent.com/ardifyxmotion/iptv-kanal/main/tv-logo/NUMBER1_RAP.png" tvg-name="Number One Rap",Number One Rap
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8
+#EXTINF:29 tvg-logo="https://raw.githubusercontent.com/ardifyxmotion/iptv-kanal/main/tv-logo/NUMBER1_ASK.png" tvg-name="Number One ASK",Number One ASK
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8
+#EXTINF:60 tvg-logo="https://raw.githubusercontent.com/ardifyxmotion/iptv-kanal/main/tv-logo/KRALPOP.png" tvg-name="Kral Pop TV",Kral Pop TV
+https://dogus.daioncdn.net/kralpoptv/kralpoptv.m3u8?app=kralpoptv_web
+#EXTINF:60 tvg-logo="https://raw.githubusercontent.com/ardifyxmotion/iptv-kanal/main/tv-logo/DREAM_TURK.png" tvg-name="DREAM TURK",DREAM TURK
+https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
+#EXTINF:30 tvg-name="4TÜRKPOP",4TÜRKPOP
+https://cdn-4turkpop.yayin.com.tr/4turkpop/4turkpop/chunklist.m3u8
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/ardifyxmotion/iptv-kanal/main/tv-logo/TMB_TR.png" tvg-name="TMB",TMB
+https://cehri50-yayinim.mkkalozgul.workers.dev/?url=https://vavoo.to/vavoo-iptv/play/3465087001358304a0f232
+#EXTINF:250 tvg-name="Damar TV",Damar TV
+https://livetv.work/play/tr/damartv.php
+#EXTINF:149 tvg-name="Ezo TV",Ezo TV
+https://livetv.work/play/tr/ezotv.php
+#EXTINF:150 tvg-name="Arma TV",Arma TV
+https://livetv.work/play/tr/armatv.php
+#EXTINF:150 tvg-name="G??? TV",G??? TV
+https://yayin.santraltr.com/hls/zeynotv.m3u8
+#EXTINF:150 tvg-name="Viva TV",Viva TV
+https://livetv.work/play/tr/vivatv.php
+#EXTINF:250 tvg-name="Genç SMS TV",Genç SMS TV
+https://livetv.work/play/tr/gencsmstv.php
+#EXTINF:76 tvg-name="Sönmez TV",Sönmez TV
+https://sonmeztv.ozelip.com.tr:3826/live/sonmeztvlive.m3u8
